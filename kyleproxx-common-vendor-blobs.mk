@@ -48,7 +48,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/hw/bplus.default.so:/system/lib/hw/bplus.default.so \
     $(LOCAL_PATH)/proprietary/lib/hw/camera.hawaii.so:/system/lib/hw/camera.hawaii.so \
     $(LOCAL_PATH)/proprietary/lib/hw/gps.hawaii.so:/system/lib/hw/gps.hawaii.so \
-    $(LOCAL_PATH)/proprietary/lib/hw/gralloc.hawaii.so:/system/lib/hw/gralloc.hawaii.so \
     $(LOCAL_PATH)/proprietary/lib/hw/hwcomposer.hawaii.so:/system/lib/hw/hwcomposer.hawaii.so \
     $(LOCAL_PATH)/proprietary/lib/hw/sensors.hawaii.so:/system/lib/hw/sensors.hawaii.so \
     $(LOCAL_PATH)/proprietary/lib/lib_DNSe_NRSS_ver224c.so:/system/lib/lib_DNSe_NRSS_ver224c.so \
