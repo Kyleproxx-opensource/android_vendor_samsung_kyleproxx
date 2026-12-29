@@ -49,7 +49,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libBrcmOMX_Component.so:/system/lib/libBrcmOMX_Component.so \
     $(LOCAL_PATH)/proprietary/lib/libBrcmOMX_Core.so:/system/lib/libBrcmOMX_Core.so \
     $(LOCAL_PATH)/proprietary/lib/libFraunhoferAAC.so:/system/lib/libFraunhoferAAC.so \
-    $(LOCAL_PATH)/proprietary/lib/libISP.so:/system/lib/libISP.so \
     $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.audio.aac.decoder.so:/system/lib/libOMX.brcm.audio.aac.decoder.so \
     $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.audio.aac.encoder.so:/system/lib/libOMX.brcm.audio.aac.encoder.so \
     $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.audio.amrnb.decoder.so:/system/lib/libOMX.brcm.audio.amrnb.decoder.so \
@@ -73,12 +72,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.vc1.hw.decoder.so:/system/lib/libOMX.brcm.video.vc1.hw.decoder.so \
     $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.vpx.decoder.so:/system/lib/libOMX.brcm.video.vpx.decoder.so \
     $(LOCAL_PATH)/proprietary/lib/libQmageDecoder.so:/system/lib/libQmageDecoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libV3D_csc.so:/system/lib/libV3D_csc.so \
-    $(LOCAL_PATH)/proprietary/lib/libV3D_driver.so:/system/lib/libV3D_driver.so \
-    $(LOCAL_PATH)/proprietary/lib/libVCE_csl.so:/system/lib/libVCE_csl.so \
-    $(LOCAL_PATH)/proprietary/lib/libVCE_driver.so:/system/lib/libVCE_driver.so \
-    $(LOCAL_PATH)/proprietary/lib/libVCE_imageconv.so:/system/lib/libVCE_imageconv.so \
-    $(LOCAL_PATH)/proprietary/lib/libVCE_vtq.so:/system/lib/libVCE_vtq.so \
     $(LOCAL_PATH)/proprietary/lib/libVCOS.so:/system/lib/libVCOS.so \
     $(LOCAL_PATH)/proprietary/lib/libWVStreamControlAPI_L3.so:/system/lib/libWVStreamControlAPI_L3.so \
     $(LOCAL_PATH)/proprietary/lib/lib_SamsungRec_V01006.so:/system/lib/lib_SamsungRec_V01006.so \
@@ -88,7 +81,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libasound.so:/system/lib/libasound.so \
     $(LOCAL_PATH)/proprietary/lib/libat.so:/system/lib/libat.so \
     $(LOCAL_PATH)/proprietary/lib/libat_stubs.so:/system/lib/libat_stubs.so \
-    $(LOCAL_PATH)/proprietary/lib/libbralloc.so:/system/lib/libbralloc.so \
     $(LOCAL_PATH)/proprietary/lib/libbrcmaacenc.so:/system/lib/libbrcmaacenc.so \
     $(LOCAL_PATH)/proprietary/lib/libbrcmamrnbaridec.so:/system/lib/libbrcmamrnbaridec.so \
     $(LOCAL_PATH)/proprietary/lib/libbrcmamrnbarienc.so:/system/lib/libbrcmamrnbarienc.so \
@@ -101,9 +93,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libbrcmparser.so:/system/lib/libbrcmparser.so \
     $(LOCAL_PATH)/proprietary/lib/libcapi2.so:/system/lib/libcapi2.so \
     $(LOCAL_PATH)/proprietary/lib/libcodec_util.so:/system/lib/libcodec_util.so \
-    $(LOCAL_PATH)/proprietary/lib/libcontainers.so:/system/lib/libcontainers.so \
-    $(LOCAL_PATH)/proprietary/lib/libcontrolcsc.so:/system/lib/libcontrolcsc.so \
-    $(LOCAL_PATH)/proprietary/lib/libfactoryutil.so:/system/lib/libfactoryutil.so \
     $(LOCAL_PATH)/proprietary/lib/libh263_dec_p3.so:/system/lib/libh263_dec_p3.so \
     $(LOCAL_PATH)/proprietary/lib/libh263_enc_p3.so:/system/lib/libh263_enc_p3.so \
     $(LOCAL_PATH)/proprietary/lib/libh264_dec_bp.so:/system/lib/libh264_dec_bp.so \
@@ -111,36 +100,19 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libh264_dummy_enc.so:/system/lib/libh264_dummy_enc.so \
     $(LOCAL_PATH)/proprietary/lib/libh264_enc_bp.so:/system/lib/libh264_enc_bp.so \
     $(LOCAL_PATH)/proprietary/lib/libhwcodec.so:/system/lib/libhwcodec.so \
-    $(LOCAL_PATH)/proprietary/lib/libjpeg_turbo.so:/system/lib/libjpeg_turbo.so \
-    $(LOCAL_PATH)/proprietary/lib/libjpega.so:/system/lib/libjpega.so \
-    $(LOCAL_PATH)/proprietary/lib/libkeystore_client.so:/system/lib/libkeystore_client.so \
-    $(LOCAL_PATH)/proprietary/lib/libmp3_dec_dummy.so:/system/lib/libmp3_dec_dummy.so \
     $(LOCAL_PATH)/proprietary/lib/libmpeg4_dec_asp.so:/system/lib/libmpeg4_dec_asp.so \
     $(LOCAL_PATH)/proprietary/lib/libmpeg4_dummy_enc.so:/system/lib/libmpeg4_dummy_enc.so \
     $(LOCAL_PATH)/proprietary/lib/libmpeg4_enc_sp.so:/system/lib/libmpeg4_enc_sp.so \
     $(LOCAL_PATH)/proprietary/lib/libmpeg4_fake_dec.so:/system/lib/libmpeg4_fake_dec.so \
-    $(LOCAL_PATH)/proprietary/lib/libomission_avoidance.so:/system/lib/libomission_avoidance.so \
     $(LOCAL_PATH)/proprietary/lib/librpc.so:/system/lib/librpc.so \
-    $(LOCAL_PATH)/proprietary/lib/libsAMRNB.so:/system/lib/libsAMRNB.so \
-    $(LOCAL_PATH)/proprietary/lib/libsAMRWB.so:/system/lib/libsAMRWB.so \
     $(LOCAL_PATH)/proprietary/lib/libsamsungRecord.so:/system/lib/libsamsungRecord.so \
     $(LOCAL_PATH)/proprietary/lib/libsamsungRecord_ns.so:/system/lib/libsamsungRecord_ns.so \
     $(LOCAL_PATH)/proprietary/lib/libsamsungSoundbooster.so:/system/lib/libsamsungSoundbooster.so \
-    $(LOCAL_PATH)/proprietary/lib/libsavsac.so:/system/lib/libsavsac.so \
-    $(LOCAL_PATH)/proprietary/lib/libsavscmn.so:/system/lib/libsavscmn.so \
-    $(LOCAL_PATH)/proprietary/lib/libsavsff.so:/system/lib/libsavsff.so \
-    $(LOCAL_PATH)/proprietary/lib/libsavsmeta.so:/system/lib/libsavsmeta.so \
-    $(LOCAL_PATH)/proprietary/lib/libsavsvc.so:/system/lib/libsavsvc.so \
     $(LOCAL_PATH)/proprietary/lib/libsecnativefeature.so:/system/lib/libsecnativefeature.so \
-    $(LOCAL_PATH)/proprietary/lib/libsecril-client.so:/system/lib/libsecril-client.so \
-    $(LOCAL_PATH)/proprietary/lib/libsmte.so:/system/lib/libsmte.so \
     $(LOCAL_PATH)/proprietary/lib/libsoc.so:/system/lib/libsoc.so \
-    $(LOCAL_PATH)/proprietary/lib/libsthmb.so:/system/lib/libsthmb.so \
     $(LOCAL_PATH)/proprietary/lib/libtiming.so:/system/lib/libtiming.so \
     $(LOCAL_PATH)/proprietary/lib/libuecodec.so:/system/lib/libuecodec.so \
     $(LOCAL_PATH)/proprietary/lib/libusb_config.so:/system/lib/libusb_config.so \
-    $(LOCAL_PATH)/proprietary/lib/libv3d.so:/system/lib/libv3d.so \
-    $(LOCAL_PATH)/proprietary/lib/libvcdecoder_jni.so:/system/lib/libvcdecoder_jni.so \
     $(LOCAL_PATH)/proprietary/lib/libvpx_dec.so:/system/lib/libvpx_dec.so \
     $(LOCAL_PATH)/proprietary/lib/libwvdrm_L3.so:/system/lib/libwvdrm_L3.so \
     $(LOCAL_PATH)/proprietary/lib/libwvm.so:/system/lib/libwvm.so \
