@@ -55,7 +55,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.mpeg4.hw.decoder.so:/system/lib/libOMX.brcm.video.mpeg4.hw.decoder.so \
     $(LOCAL_PATH)/proprietary/lib/libQmageDecoder.so:/system/lib/libQmageDecoder.so \
     $(LOCAL_PATH)/proprietary/lib/libVCOS.so:/system/lib/libVCOS.so \
-    $(LOCAL_PATH)/proprietary/lib/libWVStreamControlAPI_L3.so:/system/lib/libWVStreamControlAPI_L3.so \
     $(LOCAL_PATH)/proprietary/lib/lib_SamsungRec_V01006.so:/system/lib/lib_SamsungRec_V01006.so \
     $(LOCAL_PATH)/proprietary/lib/lib_Samsung_Resampler.so:/system/lib/lib_Samsung_Resampler.so \
     $(LOCAL_PATH)/proprietary/lib/lib_Samsung_SB_AM_for_ICS_v04004.so:/system/lib/lib_Samsung_SB_AM_for_ICS_v04004.so \
@@ -76,8 +75,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libsoc.so:/system/lib/libsoc.so \
     $(LOCAL_PATH)/proprietary/lib/libuecodec.so:/system/lib/libuecodec.so \
     $(LOCAL_PATH)/proprietary/lib/libusb_config.so:/system/lib/libusb_config.so \
-    $(LOCAL_PATH)/proprietary/lib/libwvdrm_L3.so:/system/lib/libwvdrm_L3.so \
-    $(LOCAL_PATH)/proprietary/lib/libwvm.so:/system/lib/libwvm.so \
     $(LOCAL_PATH)/proprietary/media/battery_batteryerror.qmg:/system/media/battery_batteryerror.qmg \
     $(LOCAL_PATH)/proprietary/media/battery_charging_10.qmg:/system/media/battery_charging_10.qmg \
     $(LOCAL_PATH)/proprietary/media/battery_charging_100.qmg:/system/media/battery_charging_100.qmg \
