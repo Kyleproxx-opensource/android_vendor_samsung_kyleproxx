@@ -49,28 +49,10 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libBrcmOMX_Component.so:/system/lib/libBrcmOMX_Component.so \
     $(LOCAL_PATH)/proprietary/lib/libBrcmOMX_Core.so:/system/lib/libBrcmOMX_Core.so \
     $(LOCAL_PATH)/proprietary/lib/libFraunhoferAAC.so:/system/lib/libFraunhoferAAC.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.audio.aac.decoder.so:/system/lib/libOMX.brcm.audio.aac.decoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.audio.aac.encoder.so:/system/lib/libOMX.brcm.audio.aac.encoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.audio.amrnb.decoder.so:/system/lib/libOMX.brcm.audio.amrnb.decoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.audio.amrnb.decoder.so:/system/lib/libOMX.brcm.audio.amrnb.decoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.audio.amrwb.encoder.so:/system/lib/libOMX.brcm.audio.amrwb.encoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.audio.amrwb.encoder.so:/system/lib/libOMX.brcm.audio.amrwb.encoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.audio.mp3.decoder.so:/system/lib/libOMX.brcm.audio.mp3.decoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.audio.mp3.encoder.so:/system/lib/libOMX.brcm.audio.mp3.encoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.dummy.decoder.so:/system/lib/libOMX.brcm.video.dummy.decoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.dummy.encoder.so:/system/lib/libOMX.brcm.video.dummy.encoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.h263.decoder.so:/system/lib/libOMX.brcm.video.h263.decoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.h263.encoder.so:/system/lib/libOMX.brcm.video.h263.encoder.so \
     $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.h264.async.hw.encoder.so:/system/lib/libOMX.brcm.video.h264.async.hw.encoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.h264.decoder.so:/system/lib/libOMX.brcm.video.h264.decoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.h264.encoder.so:/system/lib/libOMX.brcm.video.h264.encoder.so \
     $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.h264.hw.decoder.so:/system/lib/libOMX.brcm.video.h264.hw.decoder.so \
     $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.h264.hw.encoder.so:/system/lib/libOMX.brcm.video.h264.hw.encoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.mpeg4.decoder.so:/system/lib/libOMX.brcm.video.mpeg4.decoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.mpeg4.encoder.so:/system/lib/libOMX.brcm.video.mpeg4.encoder.so \
     $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.mpeg4.hw.decoder.so:/system/lib/libOMX.brcm.video.mpeg4.hw.decoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.vc1.hw.decoder.so:/system/lib/libOMX.brcm.video.vc1.hw.decoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.vpx.decoder.so:/system/lib/libOMX.brcm.video.vpx.decoder.so \
     $(LOCAL_PATH)/proprietary/lib/libQmageDecoder.so:/system/lib/libQmageDecoder.so \
     $(LOCAL_PATH)/proprietary/lib/libVCOS.so:/system/lib/libVCOS.so \
     $(LOCAL_PATH)/proprietary/lib/libWVStreamControlAPI_L3.so:/system/lib/libWVStreamControlAPI_L3.so \
@@ -81,39 +63,19 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libasound.so:/system/lib/libasound.so \
     $(LOCAL_PATH)/proprietary/lib/libat.so:/system/lib/libat.so \
     $(LOCAL_PATH)/proprietary/lib/libat_stubs.so:/system/lib/libat_stubs.so \
-    $(LOCAL_PATH)/proprietary/lib/libbrcmaacenc.so:/system/lib/libbrcmaacenc.so \
-    $(LOCAL_PATH)/proprietary/lib/libbrcmamrnbaridec.so:/system/lib/libbrcmamrnbaridec.so \
-    $(LOCAL_PATH)/proprietary/lib/libbrcmamrnbarienc.so:/system/lib/libbrcmamrnbarienc.so \
-    $(LOCAL_PATH)/proprietary/lib/libbrcmamrwbaridec.so:/system/lib/libbrcmamrwbaridec.so \
-    $(LOCAL_PATH)/proprietary/lib/libbrcmamrwbarienc.so:/system/lib/libbrcmamrwbarienc.so \
     $(LOCAL_PATH)/proprietary/lib/libbrcmcutils.so:/system/lib/libbrcmcutils.so \
-    $(LOCAL_PATH)/proprietary/lib/libbrcmheaacdecoder.so:/system/lib/libbrcmheaacdecoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libbrcmmp3dec.so:/system/lib/libbrcmmp3dec.so \
-    $(LOCAL_PATH)/proprietary/lib/libbrcmmp3enc.so:/system/lib/libbrcmmp3enc.so \
     $(LOCAL_PATH)/proprietary/lib/libbrcmparser.so:/system/lib/libbrcmparser.so \
     $(LOCAL_PATH)/proprietary/lib/libcapi2.so:/system/lib/libcapi2.so \
     $(LOCAL_PATH)/proprietary/lib/libcodec_util.so:/system/lib/libcodec_util.so \
-    $(LOCAL_PATH)/proprietary/lib/libh263_dec_p3.so:/system/lib/libh263_dec_p3.so \
-    $(LOCAL_PATH)/proprietary/lib/libh263_enc_p3.so:/system/lib/libh263_enc_p3.so \
-    $(LOCAL_PATH)/proprietary/lib/libh264_dec_bp.so:/system/lib/libh264_dec_bp.so \
-    $(LOCAL_PATH)/proprietary/lib/libh264_dec_hp.so:/system/lib/libh264_dec_hp.so \
-    $(LOCAL_PATH)/proprietary/lib/libh264_dummy_enc.so:/system/lib/libh264_dummy_enc.so \
-    $(LOCAL_PATH)/proprietary/lib/libh264_enc_bp.so:/system/lib/libh264_enc_bp.so \
     $(LOCAL_PATH)/proprietary/lib/libhwcodec.so:/system/lib/libhwcodec.so \
-    $(LOCAL_PATH)/proprietary/lib/libmpeg4_dec_asp.so:/system/lib/libmpeg4_dec_asp.so \
-    $(LOCAL_PATH)/proprietary/lib/libmpeg4_dummy_enc.so:/system/lib/libmpeg4_dummy_enc.so \
-    $(LOCAL_PATH)/proprietary/lib/libmpeg4_enc_sp.so:/system/lib/libmpeg4_enc_sp.so \
-    $(LOCAL_PATH)/proprietary/lib/libmpeg4_fake_dec.so:/system/lib/libmpeg4_fake_dec.so \
     $(LOCAL_PATH)/proprietary/lib/librpc.so:/system/lib/librpc.so \
     $(LOCAL_PATH)/proprietary/lib/libsamsungRecord.so:/system/lib/libsamsungRecord.so \
     $(LOCAL_PATH)/proprietary/lib/libsamsungRecord_ns.so:/system/lib/libsamsungRecord_ns.so \
     $(LOCAL_PATH)/proprietary/lib/libsamsungSoundbooster.so:/system/lib/libsamsungSoundbooster.so \
     $(LOCAL_PATH)/proprietary/lib/libsecnativefeature.so:/system/lib/libsecnativefeature.so \
     $(LOCAL_PATH)/proprietary/lib/libsoc.so:/system/lib/libsoc.so \
-    $(LOCAL_PATH)/proprietary/lib/libtiming.so:/system/lib/libtiming.so \
     $(LOCAL_PATH)/proprietary/lib/libuecodec.so:/system/lib/libuecodec.so \
     $(LOCAL_PATH)/proprietary/lib/libusb_config.so:/system/lib/libusb_config.so \
-    $(LOCAL_PATH)/proprietary/lib/libvpx_dec.so:/system/lib/libvpx_dec.so \
     $(LOCAL_PATH)/proprietary/lib/libwvdrm_L3.so:/system/lib/libwvdrm_L3.so \
     $(LOCAL_PATH)/proprietary/lib/libwvm.so:/system/lib/libwvm.so \
     $(LOCAL_PATH)/proprietary/media/battery_batteryerror.qmg:/system/media/battery_batteryerror.qmg \
