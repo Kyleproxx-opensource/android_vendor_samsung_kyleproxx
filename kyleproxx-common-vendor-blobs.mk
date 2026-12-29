@@ -27,7 +27,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/bin/wlandutservice:/system/bin/wlandutservice \
     $(LOCAL_PATH)/proprietary/etc/Volume.db:/system/etc/Volume.db \
     $(LOCAL_PATH)/proprietary/etc/asound.conf:/system/etc/asound.conf \
-    $(LOCAL_PATH)/proprietary/etc/audio_policy.conf:/system/etc/audio_policy.conf \
     $(LOCAL_PATH)/proprietary/etc/gps.conf:/system/etc/gps.conf \
     $(LOCAL_PATH)/proprietary/etc/gps/glconfig.xml:/system/etc/gps/glconfig.xml \
     $(LOCAL_PATH)/proprietary/etc/media_profiles.xml:/system/etc/media_profiles.xml \
@@ -41,7 +40,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/egl/libGLES_hawaii.so:/system/lib/egl/libGLES_hawaii.so \
     $(LOCAL_PATH)/proprietary/lib/hw/acoustics.default.so:/system/lib/hw/acoustics.default.so \
     $(LOCAL_PATH)/proprietary/lib/hw/alsa.default.so:/system/lib/hw/alsa.default.so \
-    $(LOCAL_PATH)/proprietary/lib/hw/audio.primary.hawaii.so:/system/lib/hw/audio.primary.hawaii.so \
     $(LOCAL_PATH)/proprietary/lib/hw/audio.usb.hawaii.so:/system/lib/hw/audio.usb.hawaii.so \
     $(LOCAL_PATH)/proprietary/lib/hw/bplus.default.so:/system/lib/hw/bplus.default.so \
     $(LOCAL_PATH)/proprietary/lib/hw/gps.hawaii.so:/system/lib/hw/gps.hawaii.so \
