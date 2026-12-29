@@ -25,7 +25,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/bin/mfgloader:/system/bin/mfgloader \
     $(LOCAL_PATH)/proprietary/bin/mttlogger:/system/bin/mttlogger \
     $(LOCAL_PATH)/proprietary/bin/rild:/system/bin/rild \
-    $(LOCAL_PATH)/proprietary/bin/sensord:/system/bin/sensord \
     $(LOCAL_PATH)/proprietary/bin/wlandutservice:/system/bin/wlandutservice \
     $(LOCAL_PATH)/proprietary/etc/Volume.db:/system/etc/Volume.db \
     $(LOCAL_PATH)/proprietary/etc/asound.conf:/system/etc/asound.conf \
@@ -48,7 +47,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/hw/bplus.default.so:/system/lib/hw/bplus.default.so \
     $(LOCAL_PATH)/proprietary/lib/hw/camera.hawaii.so:/system/lib/hw/camera.hawaii.so \
     $(LOCAL_PATH)/proprietary/lib/hw/gps.hawaii.so:/system/lib/hw/gps.hawaii.so \
-    $(LOCAL_PATH)/proprietary/lib/hw/sensors.hawaii.so:/system/lib/hw/sensors.hawaii.so \
     $(LOCAL_PATH)/proprietary/lib/lib_DNSe_NRSS_ver224c.so:/system/lib/lib_DNSe_NRSS_ver224c.so \
     $(LOCAL_PATH)/proprietary/lib/libBrcmOMX_Component.so:/system/lib/libBrcmOMX_Component.so \
     $(LOCAL_PATH)/proprietary/lib/libBrcmOMX_Core.so:/system/lib/libBrcmOMX_Core.so \
