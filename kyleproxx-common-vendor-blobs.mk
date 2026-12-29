@@ -24,7 +24,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/bin/lpm:/system/bin/lpm \
     $(LOCAL_PATH)/proprietary/bin/mfgloader:/system/bin/mfgloader \
     $(LOCAL_PATH)/proprietary/bin/mttlogger:/system/bin/mttlogger \
-    $(LOCAL_PATH)/proprietary/bin/rild:/system/bin/rild \
     $(LOCAL_PATH)/proprietary/bin/wlandutservice:/system/bin/wlandutservice \
     $(LOCAL_PATH)/proprietary/etc/Volume.db:/system/etc/Volume.db \
     $(LOCAL_PATH)/proprietary/etc/asound.conf:/system/etc/asound.conf \
@@ -183,6 +182,4 @@ PRODUCT_COPY_FILES += \
 # RIL libs
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libbrcm_ril_KYLEPRODS.so:system/lib/libbrcm_ril_KYLEPRODS.so \
-    $(LOCAL_PATH)/proprietary/lib/libril_KYLEPRODS.so:/system/lib/libril_KYLEPRODS.so \
-    $(LOCAL_PATH)/proprietary/lib/libbrcm_ril_KYLEPRO.so:system/lib/libbrcm_ril_KYLEPRO.so \
-    $(LOCAL_PATH)/proprietary/lib/libril_KYLEPRO.so:/system/lib/libril_KYLEPRO.so
+    $(LOCAL_PATH)/proprietary/lib/libbrcm_ril_KYLEPRO.so:system/lib/libbrcm_ril_KYLEPRO.so
