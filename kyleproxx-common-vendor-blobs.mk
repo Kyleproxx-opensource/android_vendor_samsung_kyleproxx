@@ -45,7 +45,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/hw/audio.primary.hawaii.so:/system/lib/hw/audio.primary.hawaii.so \
     $(LOCAL_PATH)/proprietary/lib/hw/audio.usb.hawaii.so:/system/lib/hw/audio.usb.hawaii.so \
     $(LOCAL_PATH)/proprietary/lib/hw/bplus.default.so:/system/lib/hw/bplus.default.so \
-    $(LOCAL_PATH)/proprietary/lib/hw/camera.hawaii.so:/system/lib/hw/camera.hawaii.so \
     $(LOCAL_PATH)/proprietary/lib/hw/gps.hawaii.so:/system/lib/hw/gps.hawaii.so \
     $(LOCAL_PATH)/proprietary/lib/lib_DNSe_NRSS_ver224c.so:/system/lib/lib_DNSe_NRSS_ver224c.so \
     $(LOCAL_PATH)/proprietary/lib/libBrcmOMX_Component.so:/system/lib/libBrcmOMX_Component.so \
@@ -113,7 +112,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libh264_dummy_enc.so:/system/lib/libh264_dummy_enc.so \
     $(LOCAL_PATH)/proprietary/lib/libh264_enc_bp.so:/system/lib/libh264_enc_bp.so \
     $(LOCAL_PATH)/proprietary/lib/libhwcodec.so:/system/lib/libhwcodec.so \
-    $(LOCAL_PATH)/proprietary/lib/libisp2.so:/system/lib/libisp2.so \
     $(LOCAL_PATH)/proprietary/lib/libjpeg_turbo.so:/system/lib/libjpeg_turbo.so \
     $(LOCAL_PATH)/proprietary/lib/libjpega.so:/system/lib/libjpega.so \
     $(LOCAL_PATH)/proprietary/lib/libkeystore_client.so:/system/lib/libkeystore_client.so \
