@@ -145,7 +145,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libsthmb.so:/system/lib/libsthmb.so \
     $(LOCAL_PATH)/proprietary/lib/libtiming.so:/system/lib/libtiming.so \
     $(LOCAL_PATH)/proprietary/lib/libuecodec.so:/system/lib/libuecodec.so \
-    $(LOCAL_PATH)/proprietary/lib/libuip.so:/system/lib/libuip.so \
     $(LOCAL_PATH)/proprietary/lib/libusb_config.so:/system/lib/libusb_config.so \
     $(LOCAL_PATH)/proprietary/lib/libv3d.so:/system/lib/libv3d.so \
     $(LOCAL_PATH)/proprietary/lib/libvcdecoder_jni.so:/system/lib/libvcdecoder_jni.so \
