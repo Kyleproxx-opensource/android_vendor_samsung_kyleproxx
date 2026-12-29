@@ -53,7 +53,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libat_stubs.so:/system/lib/libat_stubs.so \
     $(LOCAL_PATH)/proprietary/lib/libbrcmcutils.so:/system/lib/libbrcmcutils.so \
     $(LOCAL_PATH)/proprietary/lib/libbrcmparser.so:/system/lib/libbrcmparser.so \
-    $(LOCAL_PATH)/proprietary/lib/libcapi2.so:/system/lib/libcapi2.so \
     $(LOCAL_PATH)/proprietary/lib/libcodec_util.so:/system/lib/libcodec_util.so \
     $(LOCAL_PATH)/proprietary/lib/libhwcodec.so:/system/lib/libhwcodec.so \
     $(LOCAL_PATH)/proprietary/lib/libsecnativefeature.so:/system/lib/libsecnativefeature.so \
