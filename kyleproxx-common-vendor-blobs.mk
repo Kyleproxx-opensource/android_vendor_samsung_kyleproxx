@@ -25,8 +25,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/bin/mfgloader:/system/bin/mfgloader \
     $(LOCAL_PATH)/proprietary/bin/mttlogger:/system/bin/mttlogger \
     $(LOCAL_PATH)/proprietary/bin/wlandutservice:/system/bin/wlandutservice \
-    $(LOCAL_PATH)/proprietary/etc/Volume.db:/system/etc/Volume.db \
-    $(LOCAL_PATH)/proprietary/etc/asound.conf:/system/etc/asound.conf \
     $(LOCAL_PATH)/proprietary/etc/gps.conf:/system/etc/gps.conf \
     $(LOCAL_PATH)/proprietary/etc/gps/glconfig.xml:/system/etc/gps/glconfig.xml \
     $(LOCAL_PATH)/proprietary/etc/media_profiles.xml:/system/etc/media_profiles.xml \
@@ -38,12 +36,8 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/etc/wifi/nvram_net.txt:/system/etc/wifi/nvram_net.txt \
     $(LOCAL_PATH)/proprietary/etc/wifi/wpa_supplicant.conf:/system/etc/wifi/wpa_supplicant.conf \
     $(LOCAL_PATH)/proprietary/lib/egl/libGLES_hawaii.so:/system/lib/egl/libGLES_hawaii.so \
-    $(LOCAL_PATH)/proprietary/lib/hw/acoustics.default.so:/system/lib/hw/acoustics.default.so \
-    $(LOCAL_PATH)/proprietary/lib/hw/alsa.default.so:/system/lib/hw/alsa.default.so \
-    $(LOCAL_PATH)/proprietary/lib/hw/audio.usb.hawaii.so:/system/lib/hw/audio.usb.hawaii.so \
     $(LOCAL_PATH)/proprietary/lib/hw/bplus.default.so:/system/lib/hw/bplus.default.so \
     $(LOCAL_PATH)/proprietary/lib/hw/gps.hawaii.so:/system/lib/hw/gps.hawaii.so \
-    $(LOCAL_PATH)/proprietary/lib/lib_DNSe_NRSS_ver224c.so:/system/lib/lib_DNSe_NRSS_ver224c.so \
     $(LOCAL_PATH)/proprietary/lib/libBrcmOMX_Component.so:/system/lib/libBrcmOMX_Component.so \
     $(LOCAL_PATH)/proprietary/lib/libBrcmOMX_Core.so:/system/lib/libBrcmOMX_Core.so \
     $(LOCAL_PATH)/proprietary/lib/libFraunhoferAAC.so:/system/lib/libFraunhoferAAC.so \
@@ -53,9 +47,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.mpeg4.hw.decoder.so:/system/lib/libOMX.brcm.video.mpeg4.hw.decoder.so \
     $(LOCAL_PATH)/proprietary/lib/libQmageDecoder.so:/system/lib/libQmageDecoder.so \
     $(LOCAL_PATH)/proprietary/lib/libVCOS.so:/system/lib/libVCOS.so \
-    $(LOCAL_PATH)/proprietary/lib/lib_SamsungRec_V01006.so:/system/lib/lib_SamsungRec_V01006.so \
-    $(LOCAL_PATH)/proprietary/lib/lib_Samsung_Resampler.so:/system/lib/lib_Samsung_Resampler.so \
-    $(LOCAL_PATH)/proprietary/lib/lib_Samsung_SB_AM_for_ICS_v04004.so:/system/lib/lib_Samsung_SB_AM_for_ICS_v04004.so \
     $(LOCAL_PATH)/proprietary/lib/libaacdecoderwrapper.so:/system/lib/libaacdecoderwrapper.so \
     $(LOCAL_PATH)/proprietary/lib/libasound.so:/system/lib/libasound.so \
     $(LOCAL_PATH)/proprietary/lib/libat.so:/system/lib/libat.so \
@@ -66,9 +57,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libcodec_util.so:/system/lib/libcodec_util.so \
     $(LOCAL_PATH)/proprietary/lib/libhwcodec.so:/system/lib/libhwcodec.so \
     $(LOCAL_PATH)/proprietary/lib/librpc.so:/system/lib/librpc.so \
-    $(LOCAL_PATH)/proprietary/lib/libsamsungRecord.so:/system/lib/libsamsungRecord.so \
-    $(LOCAL_PATH)/proprietary/lib/libsamsungRecord_ns.so:/system/lib/libsamsungRecord_ns.so \
-    $(LOCAL_PATH)/proprietary/lib/libsamsungSoundbooster.so:/system/lib/libsamsungSoundbooster.so \
     $(LOCAL_PATH)/proprietary/lib/libsecnativefeature.so:/system/lib/libsecnativefeature.so \
     $(LOCAL_PATH)/proprietary/lib/libsoc.so:/system/lib/libsoc.so \
     $(LOCAL_PATH)/proprietary/lib/libuecodec.so:/system/lib/libuecodec.so \
@@ -103,9 +91,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/usr/keylayout/bcm_keypad_v2.kl:/system/usr/keylayout/bcm_keypad_v2.kl \
     $(LOCAL_PATH)/proprietary/usr/keylayout/gpio-keys.kl:/system/usr/keylayout/gpio-keys.kl \
     $(LOCAL_PATH)/proprietary/usr/keylayout/samsung-keypad.kl:/system/usr/keylayout/samsung-keypad.kl \
-    $(LOCAL_PATH)/proprietary/usr/lib/alsa-lib/libasound_module_pcm_bcmfilter.so:/system/usr/lib/alsa-lib/libasound_module_pcm_bcmfilter.so \
-    $(LOCAL_PATH)/proprietary/usr/lib/alsa-lib/libbcm_hp_filter.so:/system/usr/lib/alsa-lib/libbcm_hp_filter.so \
-    $(LOCAL_PATH)/proprietary/usr/lib/alsa-lib/libbcm_test_filter.so:/system/usr/lib/alsa-lib/libbcm_test_filter.so \
     $(LOCAL_PATH)/proprietary/usr/share/alsa/alsa.conf:/system/usr/share/alsa/alsa.conf
 
 # RIL libs
