@@ -19,24 +19,16 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/bin/bkmgrd:/system/bin/bkmgrd \
     $(LOCAL_PATH)/proprietary/bin/glgps:/system/bin/glgps \
     $(LOCAL_PATH)/proprietary/bin/gps.cer:/system/bin/gps.cer \
-    $(LOCAL_PATH)/proprietary/bin/gpslogd:/system/bin/gpslogd \
-    $(LOCAL_PATH)/proprietary/bin/immvibed:/system/bin/immvibed \
     $(LOCAL_PATH)/proprietary/bin/lpm:/system/bin/lpm \
-    $(LOCAL_PATH)/proprietary/bin/mfgloader:/system/bin/mfgloader \
-    $(LOCAL_PATH)/proprietary/bin/mttlogger:/system/bin/mttlogger \
-    $(LOCAL_PATH)/proprietary/bin/wlandutservice:/system/bin/wlandutservice \
     $(LOCAL_PATH)/proprietary/etc/gps.conf:/system/etc/gps.conf \
     $(LOCAL_PATH)/proprietary/etc/gps/glconfig.xml:/system/etc/gps/glconfig.xml \
     $(LOCAL_PATH)/proprietary/etc/media_profiles.xml:/system/etc/media_profiles.xml \
     $(LOCAL_PATH)/proprietary/etc/wifi/bcmdhd_apsta.bin:/system/etc/wifi/bcmdhd_apsta.bin \
-    $(LOCAL_PATH)/proprietary/etc/wifi/bcmdhd_mfg.bin:/system/etc/wifi/bcmdhd_mfg.bin \
     $(LOCAL_PATH)/proprietary/etc/wifi/bcmdhd_p2p.bin:/system/etc/wifi/bcmdhd_p2p.bin \
     $(LOCAL_PATH)/proprietary/etc/wifi/bcmdhd_sta.bin:/system/etc/wifi/bcmdhd_sta.bin \
-    $(LOCAL_PATH)/proprietary/etc/wifi/nvram_mfg.txt:/system/etc/wifi/nvram_mfg.txt \
     $(LOCAL_PATH)/proprietary/etc/wifi/nvram_net.txt:/system/etc/wifi/nvram_net.txt \
     $(LOCAL_PATH)/proprietary/etc/wifi/wpa_supplicant.conf:/system/etc/wifi/wpa_supplicant.conf \
     $(LOCAL_PATH)/proprietary/lib/egl/libGLES_hawaii.so:/system/lib/egl/libGLES_hawaii.so \
-    $(LOCAL_PATH)/proprietary/lib/hw/bplus.default.so:/system/lib/hw/bplus.default.so \
     $(LOCAL_PATH)/proprietary/lib/hw/gps.hawaii.so:/system/lib/hw/gps.hawaii.so \
     $(LOCAL_PATH)/proprietary/lib/libBrcmOMX_Component.so:/system/lib/libBrcmOMX_Component.so \
     $(LOCAL_PATH)/proprietary/lib/libBrcmOMX_Core.so:/system/lib/libBrcmOMX_Core.so \
@@ -48,17 +40,10 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libQmageDecoder.so:/system/lib/libQmageDecoder.so \
     $(LOCAL_PATH)/proprietary/lib/libVCOS.so:/system/lib/libVCOS.so \
     $(LOCAL_PATH)/proprietary/lib/libaacdecoderwrapper.so:/system/lib/libaacdecoderwrapper.so \
-    $(LOCAL_PATH)/proprietary/lib/libasound.so:/system/lib/libasound.so \
-    $(LOCAL_PATH)/proprietary/lib/libat.so:/system/lib/libat.so \
-    $(LOCAL_PATH)/proprietary/lib/libat_stubs.so:/system/lib/libat_stubs.so \
     $(LOCAL_PATH)/proprietary/lib/libbrcmcutils.so:/system/lib/libbrcmcutils.so \
-    $(LOCAL_PATH)/proprietary/lib/libbrcmparser.so:/system/lib/libbrcmparser.so \
     $(LOCAL_PATH)/proprietary/lib/libcodec_util.so:/system/lib/libcodec_util.so \
     $(LOCAL_PATH)/proprietary/lib/libhwcodec.so:/system/lib/libhwcodec.so \
-    $(LOCAL_PATH)/proprietary/lib/libsecnativefeature.so:/system/lib/libsecnativefeature.so \
     $(LOCAL_PATH)/proprietary/lib/libsoc.so:/system/lib/libsoc.so \
-    $(LOCAL_PATH)/proprietary/lib/libuecodec.so:/system/lib/libuecodec.so \
-    $(LOCAL_PATH)/proprietary/lib/libusb_config.so:/system/lib/libusb_config.so \
     $(LOCAL_PATH)/proprietary/media/battery_batteryerror.qmg:/system/media/battery_batteryerror.qmg \
     $(LOCAL_PATH)/proprietary/media/battery_charging_10.qmg:/system/media/battery_charging_10.qmg \
     $(LOCAL_PATH)/proprietary/media/battery_charging_100.qmg:/system/media/battery_charging_100.qmg \
@@ -88,8 +73,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/usr/keylayout/bcm_headset.kl:/system/usr/keylayout/bcm_headset.kl \
     $(LOCAL_PATH)/proprietary/usr/keylayout/bcm_keypad_v2.kl:/system/usr/keylayout/bcm_keypad_v2.kl \
     $(LOCAL_PATH)/proprietary/usr/keylayout/gpio-keys.kl:/system/usr/keylayout/gpio-keys.kl \
-    $(LOCAL_PATH)/proprietary/usr/keylayout/samsung-keypad.kl:/system/usr/keylayout/samsung-keypad.kl \
-    $(LOCAL_PATH)/proprietary/usr/share/alsa/alsa.conf:/system/usr/share/alsa/alsa.conf
+    $(LOCAL_PATH)/proprietary/usr/keylayout/samsung-keypad.kl:/system/usr/keylayout/samsung-keypad.kl
 
 # Widevine L3 for MediaDrm, closed source: from TheMuppets/proprietary_vendor_google cm-14.1, seed
 PRODUCT_COPY_FILES += \
