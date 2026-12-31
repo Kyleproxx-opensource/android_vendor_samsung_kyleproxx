@@ -1,21 +1,15 @@
 # Proprietary blob for GT-S758X (kyleproxx)
 
 ### File info:
-  * S7272XXUAOD1: 
-    * /lib/hw/audio.primary.hawaii.so
-    * /lib/lib_DNSe_NRSS_ver224c.so
-    * /lib/lib_Samsung_Resampler.so
-    * /lib/lib_Samsung_SB_AM_for_ICS_v04004.so
-    * /lib/lib_SamsungRec_V01006.so
-    * /lib/libsamsungRecord.so
-    * /lib/libsamsungRecord_ns.so
-    * /lib/libsamsungSoundbooster.so
+Only what has no open replacement yet: firmware, GPS, Widevine, the backup of the modem's data, and
+the charging screen. Everything else is built from `hardware/broadcom/hawaii` and
+`hardware/broadcom/hawaii-gles`.
   * G310HNXXU0APA1:
     * /bin/lpm
-  * S7582XXUAOJ1:
-    * /lib/libbrcm_ril_KYLEPRODS.so
-    * /lib/libril_KYLEPRODS.so
+  * TheMuppets/proprietary_vendor_google:
+    * /vendor/lib/mediadrm/libwvdrmengine.so
   * S7580XXUBOL1:
+    * /vendor/firmware/*_vce.bin: programs of the video processor, taken out of its video libraries
     * The rest
 
 ### Other resource:

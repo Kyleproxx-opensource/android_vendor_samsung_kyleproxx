@@ -13,6 +13,5 @@
 # limitations under the License.
 
 # Pick up overlay for features that depend on non-open-source files
-DEVICE_PACKAGE_OVERLAYS += vendor/samsung/kyleproxx/overlay
 
 $(call inherit-product, vendor/samsung/kyleproxx/kyleproxx-common-vendor-blobs.mk)
