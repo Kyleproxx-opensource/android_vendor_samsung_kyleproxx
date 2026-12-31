@@ -29,16 +29,8 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/etc/wifi/nvram_net.txt:/system/etc/wifi/nvram_net.txt \
     $(LOCAL_PATH)/proprietary/etc/wifi/wpa_supplicant.conf:/system/etc/wifi/wpa_supplicant.conf \
     $(LOCAL_PATH)/proprietary/lib/hw/gps.hawaii.so:/system/lib/hw/gps.hawaii.so \
-    $(LOCAL_PATH)/proprietary/lib/libBrcmOMX_Component.so:/system/lib/libBrcmOMX_Component.so \
-    $(LOCAL_PATH)/proprietary/lib/libBrcmOMX_Core.so:/system/lib/libBrcmOMX_Core.so \
-    $(LOCAL_PATH)/proprietary/lib/libFraunhoferAAC.so:/system/lib/libFraunhoferAAC.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.mpeg4.hw.decoder.so:/system/lib/libOMX.brcm.video.mpeg4.hw.decoder.so \
     $(LOCAL_PATH)/proprietary/lib/libQmageDecoder.so:/system/lib/libQmageDecoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libVCOS.so:/system/lib/libVCOS.so \
-    $(LOCAL_PATH)/proprietary/lib/libaacdecoderwrapper.so:/system/lib/libaacdecoderwrapper.so \
     $(LOCAL_PATH)/proprietary/lib/libbrcmcutils.so:/system/lib/libbrcmcutils.so \
-    $(LOCAL_PATH)/proprietary/lib/libcodec_util.so:/system/lib/libcodec_util.so \
-    $(LOCAL_PATH)/proprietary/lib/libhwcodec.so:/system/lib/libhwcodec.so \
     $(LOCAL_PATH)/proprietary/lib/libsoc.so:/system/lib/libsoc.so \
     $(LOCAL_PATH)/proprietary/media/battery_batteryerror.qmg:/system/media/battery_batteryerror.qmg \
     $(LOCAL_PATH)/proprietary/media/battery_charging_10.qmg:/system/media/battery_charging_10.qmg \
@@ -74,7 +66,8 @@ PRODUCT_COPY_FILES += \
 # Programs for the chip's video processor, taken out of Broadcom's libhwcodec.so; for libvcodec
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/vendor/firmware/h264dec_vce.bin:/system/vendor/firmware/h264dec_vce.bin \
-    $(LOCAL_PATH)/proprietary/vendor/firmware/h264enc_vce.bin:/system/vendor/firmware/h264enc_vce.bin
+    $(LOCAL_PATH)/proprietary/vendor/firmware/h264enc_vce.bin:/system/vendor/firmware/h264enc_vce.bin \
+    $(LOCAL_PATH)/proprietary/vendor/firmware/mpeg4dec_vce.bin:/system/vendor/firmware/mpeg4dec_vce.bin
 
 # Widevine L3 for MediaDrm, closed source: from TheMuppets/proprietary_vendor_google cm-14.1, seed
 PRODUCT_COPY_FILES += \
