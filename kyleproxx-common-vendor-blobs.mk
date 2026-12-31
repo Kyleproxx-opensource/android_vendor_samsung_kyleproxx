@@ -42,6 +42,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/vendor/firmware/h264enc_vce.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/h264enc_vce.bin \
     $(LOCAL_PATH)/proprietary/vendor/firmware/mpeg4dec_vce.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mpeg4dec_vce.bin
 
-# Widevine L3 for MediaDrm, closed source: from TheMuppets/proprietary_vendor_google cm-14.1, seed
+# Widevine L3 for MediaDrm, closed source: from TheMuppets/proprietary_vendor_oneplus lineage-15.1,
+# oneplus3. It has to do without the divide instructions, which the Cortex-A9 lacks.
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/vendor/lib/mediadrm/libwvdrmengine.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediadrm/libwvdrmengine.so
