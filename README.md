@@ -1,4 +1,7 @@
-# Proprietary blob for GT-S758X (kyleproxx)
+# Proprietary blob for GT-S758X (kyleproxx), Android 8.1 Oreo
+
+This branch, `lineage-15.1`, is for **Android 8.1 (Oreo)** and is work in progress. The one for
+Android 7.1 (Nougat) is `cm-14.1`.
 
 ### File info:
 Only what has no open replacement yet: firmware, the GPS service, Widevine and the backup of the modem's
