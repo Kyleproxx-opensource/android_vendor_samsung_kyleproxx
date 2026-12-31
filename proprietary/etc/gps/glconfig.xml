@@ -20,7 +20,7 @@
         arp-supl-use-apn="false"
         acSuplServer="supl.google.com"
         SuplPort="7276"
-        tlsCertPath="/system/bin/gps.cer"        
+        tlsCertPath="/vendor/etc/gps/gps.cer"        
         SuplUT1Seconds="20"
         SuplUT2Seconds="20"
         SuplUT3Seconds="20"
