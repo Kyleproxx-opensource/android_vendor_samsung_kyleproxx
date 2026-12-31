@@ -32,8 +32,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libBrcmOMX_Component.so:/system/lib/libBrcmOMX_Component.so \
     $(LOCAL_PATH)/proprietary/lib/libBrcmOMX_Core.so:/system/lib/libBrcmOMX_Core.so \
     $(LOCAL_PATH)/proprietary/lib/libFraunhoferAAC.so:/system/lib/libFraunhoferAAC.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.h264.async.hw.encoder.so:/system/lib/libOMX.brcm.video.h264.async.hw.encoder.so \
-    $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.h264.hw.encoder.so:/system/lib/libOMX.brcm.video.h264.hw.encoder.so \
     $(LOCAL_PATH)/proprietary/lib/libOMX.brcm.video.mpeg4.hw.decoder.so:/system/lib/libOMX.brcm.video.mpeg4.hw.decoder.so \
     $(LOCAL_PATH)/proprietary/lib/libQmageDecoder.so:/system/lib/libQmageDecoder.so \
     $(LOCAL_PATH)/proprietary/lib/libVCOS.so:/system/lib/libVCOS.so \
@@ -73,9 +71,10 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/usr/keylayout/gpio-keys.kl:/system/usr/keylayout/gpio-keys.kl \
     $(LOCAL_PATH)/proprietary/usr/keylayout/samsung-keypad.kl:/system/usr/keylayout/samsung-keypad.kl
 
-# Program for the chip's video processor, taken out of Broadcom's libhwcodec.so; for libvcodec
+# Programs for the chip's video processor, taken out of Broadcom's libhwcodec.so; for libvcodec
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/proprietary/vendor/firmware/h264dec_vce.bin:/system/vendor/firmware/h264dec_vce.bin
+    $(LOCAL_PATH)/proprietary/vendor/firmware/h264dec_vce.bin:/system/vendor/firmware/h264dec_vce.bin \
+    $(LOCAL_PATH)/proprietary/vendor/firmware/h264enc_vce.bin:/system/vendor/firmware/h264enc_vce.bin
 
 # Widevine L3 for MediaDrm, closed source: from TheMuppets/proprietary_vendor_google cm-14.1, seed
 PRODUCT_COPY_FILES += \
