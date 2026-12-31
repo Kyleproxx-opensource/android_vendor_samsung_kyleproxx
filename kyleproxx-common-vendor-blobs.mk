@@ -19,7 +19,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/bin/bkmgrd:/system/bin/bkmgrd \
     $(LOCAL_PATH)/proprietary/bin/glgps:/system/bin/glgps \
     $(LOCAL_PATH)/proprietary/bin/gps.cer:/system/bin/gps.cer \
-    $(LOCAL_PATH)/proprietary/bin/lpm:/system/bin/lpm \
     $(LOCAL_PATH)/proprietary/etc/gps.conf:/system/etc/gps.conf \
     $(LOCAL_PATH)/proprietary/etc/gps/glconfig.xml:/system/etc/gps/glconfig.xml \
     $(LOCAL_PATH)/proprietary/etc/media_profiles.xml:/system/etc/media_profiles.xml \
@@ -28,32 +27,8 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/etc/wifi/bcmdhd_sta.bin:/system/etc/wifi/bcmdhd_sta.bin \
     $(LOCAL_PATH)/proprietary/etc/wifi/nvram_net.txt:/system/etc/wifi/nvram_net.txt \
     $(LOCAL_PATH)/proprietary/etc/wifi/wpa_supplicant.conf:/system/etc/wifi/wpa_supplicant.conf \
-    $(LOCAL_PATH)/proprietary/lib/libQmageDecoder.so:/system/lib/libQmageDecoder.so \
     $(LOCAL_PATH)/proprietary/lib/libbrcmcutils.so:/system/lib/libbrcmcutils.so \
     $(LOCAL_PATH)/proprietary/lib/libsoc.so:/system/lib/libsoc.so \
-    $(LOCAL_PATH)/proprietary/media/battery_batteryerror.qmg:/system/media/battery_batteryerror.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_10.qmg:/system/media/battery_charging_10.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_100.qmg:/system/media/battery_charging_100.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_15.qmg:/system/media/battery_charging_15.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_20.qmg:/system/media/battery_charging_20.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_25.qmg:/system/media/battery_charging_25.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_30.qmg:/system/media/battery_charging_30.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_35.qmg:/system/media/battery_charging_35.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_40.qmg:/system/media/battery_charging_40.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_45.qmg:/system/media/battery_charging_45.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_5.qmg:/system/media/battery_charging_5.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_50.qmg:/system/media/battery_charging_50.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_55.qmg:/system/media/battery_charging_55.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_60.qmg:/system/media/battery_charging_60.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_65.qmg:/system/media/battery_charging_65.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_70.qmg:/system/media/battery_charging_70.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_75.qmg:/system/media/battery_charging_75.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_80.qmg:/system/media/battery_charging_80.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_85.qmg:/system/media/battery_charging_85.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_90.qmg:/system/media/battery_charging_90.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_charging_95.qmg:/system/media/battery_charging_95.qmg \
-    $(LOCAL_PATH)/proprietary/media/battery_error.qmg:/system/media/battery_error.qmg \
-    $(LOCAL_PATH)/proprietary/media/chargingwarning.qmg:/system/media/chargingwarning.qmg \
     $(LOCAL_PATH)/proprietary/usr/idc/sec_touchscreen.idc:/system/usr/idc/sec_touchscreen.idc \
     $(LOCAL_PATH)/proprietary/usr/idc/Vendor_0001_Product_0001_Version_0100.idc:/system/usr/idc/Vendor_0001_Product_0001_Version_0100.idc \
     $(LOCAL_PATH)/proprietary/usr/keychars/bcm_keypad_v2.kcm:/system/usr/keychars/bcm_keypad_v2.kcm \
