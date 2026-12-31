@@ -28,7 +28,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/etc/wifi/bcmdhd_sta.bin:/system/etc/wifi/bcmdhd_sta.bin \
     $(LOCAL_PATH)/proprietary/etc/wifi/nvram_net.txt:/system/etc/wifi/nvram_net.txt \
     $(LOCAL_PATH)/proprietary/etc/wifi/wpa_supplicant.conf:/system/etc/wifi/wpa_supplicant.conf \
-    $(LOCAL_PATH)/proprietary/lib/hw/gps.hawaii.so:/system/lib/hw/gps.hawaii.so \
     $(LOCAL_PATH)/proprietary/lib/libQmageDecoder.so:/system/lib/libQmageDecoder.so \
     $(LOCAL_PATH)/proprietary/lib/libbrcmcutils.so:/system/lib/libbrcmcutils.so \
     $(LOCAL_PATH)/proprietary/lib/libsoc.so:/system/lib/libsoc.so \

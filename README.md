@@ -1,7 +1,7 @@
 # Proprietary blob for GT-S758X (kyleproxx)
 
 ### File info:
-Only what has no open replacement yet: firmware, GPS, Widevine, the backup of the modem's data, and
+Only what has no open replacement yet: firmware, the GPS service, Widevine, the backup of the modem's data, and
 the charging screen. Everything else is built from `hardware/broadcom/hawaii` and
 `hardware/broadcom/hawaii-gles`.
   * G310HNXXU0APA1:
